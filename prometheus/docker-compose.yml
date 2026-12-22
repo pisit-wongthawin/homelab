@@ -27,7 +27,7 @@ services:
       - NUT_EXPORTER_SERVER=192.168.0.100
 
   cadvisor:
-    image: gcr.io/cadvisor/cadvisor:v0.47.2
+    image: ghcr.io/google/cadvisor:v0.60.5
     container_name: cadvisor
     privileged: true
     devices:
@@ -38,11 +38,6 @@ services:
       - /sys:/sys:ro
       - /var/lib/docker/:/var/lib/docker:ro
       - /dev/disk/:/dev/disk:ro
-      - /sys/fs/cgroup:/sys/fs/cgroup:ro
-      - /var/run/docker.sock:/var/run/docker.sock:ro
-      - /run/containerd/containerd.sock:/run/containerd/containerd.sock:ro
-      - /var/lib/containerd:/var/lib/containerd:ro
-
     ports:
       - "9999:8080"
 
