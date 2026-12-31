@@ -1,1 +1,1 @@
-![Network view](docs/network_view.png)
+![Network view](docs/network_view.png?v=2)
